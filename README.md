@@ -33,7 +33,7 @@ Notes
 - Logging uses the platform logger where one exists and `printf` everywhere else.
 
 Quick testing
-- Host simulator (runs on your machine with the stub HAL):
+- Host simulator:
   - Configure and build: `cmake -S embnode -B embnode/build -DEMBNODE_BUILD_FREERTOS_LIB=OFF -DEMBNODE_BUILD_HOST_SIM=ON && cmake --build embnode/build`
   - Run: `./embnode/build/embnode_host_sim`
   - It exercises telemetry encode/decode and duty-cycle power math using the stub HAL.
@@ -50,5 +50,4 @@ Quick testing
 
 CI
 - GitHub Actions builds the host simulator and contract tests, then repeats them
-  with AddressSanitizer and UndefinedBehaviorSanitizer. Everything runs on the
-  CI runner itself.
+  with AddressSanitizer and UndefinedBehaviorSanitizer.
